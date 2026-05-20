@@ -17,7 +17,7 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
     <header>
       {/* ANNOUNCEMENT BAR */}
       <div className="topbar">
-        ⚠ A Reforma Tributária já está em vigor — sua empresa ainda tem tempo de se reposicionar
+        ⚠ A Reforma Tributária já começou a mudar o cenário das pequenas empresas
       </div>
     </header>
 
@@ -31,14 +31,14 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
 
           <p className="hero-sub">
             Entenda o que mudou, proteja sua margem, mantenha seus clientes B2B
-            e corrija agora os erros que já estão corroendo o caixa de quem não se adaptou.
+            e entenda ajustes que muitas empresas estão fazendo no fluxo de caixa.
           </p>
 
           <div className="hero-book">
             <div className="book-icon">📘</div>
             <div className="book-info">
               <p>Manual completo · 7 capítulos</p>
-              <strong>Reforma Tributária 2026 — O Manual de Sobrevivência para Pequenas Empresas</strong>
+              <strong>Reforma Tributária 2026 — O Manual de Adaptação e Preparação para Pequenas Empresas</strong>
             </div>
           </div>
 
@@ -93,8 +93,7 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
           </p>
           <p className="section-body" style={{ marginTop: '16px' }}>
             IBS, CBS, IVA, Split Payment: cada um desses mecanismos já opera com lógica nova.
-            Quem compreender essa lógica agora ainda consegue se reposicionar. Quem ignorar,
-            vai absorver o custo sem saber de onde ele veio.
+            Quem compreender essa lógica agora ainda consegue se reposicionar. Quem entender a mudança mais cedo terá mais clareza para se adaptar.
           </p>
 
           <div className="urgency-strip" style={{ marginTop: '36px' }}>
@@ -114,8 +113,8 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
             </div>
             <div className="risk-card">
               <div className="risk-number">02</div>
-              <h3>Perda de clientes B2B</h3>
-              <p>Empresas que compram vão priorizar fornecedores que geram crédito tributário. Estar fora desse critério significa perder contratos.</p>
+              <h3>Atratividade B2B</h3>
+              <p>Empresas que compram vão priorizar fornecedores que geram crédito tributário. Novos critérios podem influenciar negociações B2B.</p>
             </div>
             <div className="risk-card">
               <div className="risk-number">03</div>
@@ -147,7 +146,7 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
             <div className="chapter-item">
               <div className="chapter-num">2</div>
               <div className="chapter-text">
-                <strong>O risco invisível que pode destruir sua margem</strong>
+                <strong>O risco invisível que pode impactar sua margem</strong>
                 <span>Os três riscos silenciosos que estão se formando agora — e como identificá-los antes que seja tarde.</span>
               </div>
             </div>
@@ -182,7 +181,7 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
             <div className="chapter-item">
               <div className="chapter-num">7</div>
               <div className="chapter-text">
-                <strong>Checklist de Sobrevivência 2026</strong>
+                <strong>Checklist de Adaptação e Preparação 2026</strong>
                 <span>Roteiro de ações concretas + as 3 conversas que você precisa ter agora (com contador, clientes e banco).</span>
               </div>
             </div>
@@ -250,7 +249,7 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
               <div className="check-icon">
                 <svg viewBox="0 0 12 12" fill="none" stroke="white" strokeWidth="2.5"><polyline points="2,6 5,9 10,3"/></svg>
               </div>
-              <span><strong>Checklist de Sobrevivência 2026</strong> — roteiro prático com ações concretas para implementar agora, organizadas por prioridade</span>
+              <span><strong>Checklist de Adaptação e Preparação 2026</strong> — roteiro prático com ações concretas para implementar agora, organizadas por prioridade</span>
             </div>
             <div className="check-item">
               <div className="check-icon">
@@ -315,7 +314,7 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
         <div className="container" style={{ maxWidth: '1000px' }}>
           <div style={{ textAlign: 'center', marginBottom: '40px' }}>
             <div className="section-label" style={{ color: 'var(--gold)' }}>Sua oferta de hoje</div>
-            <h2 className="section-title" style={{ color: 'var(--white)' }}>Você ainda está a tempo.<br />Mas a janela está se fechando.</h2>
+            <h2 className="section-title" style={{ color: 'var(--white)' }}>Você ainda está a tempo.<br />Este é um bom momento para entender as mudanças.</h2>
           </div>
 
           <div className="flex flex-col lg:flex-row items-center gap-12">
@@ -341,7 +340,7 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
               <div className="offer-box" style={{ margin: '0 auto', width: '100%', maxWidth: '100%' }}>
                 <div className="offer-header">
                   <p>Acesso completo · Download imediato</p>
-                  <strong>Reforma Tributária 2026 — Manual de Sobrevivência</strong>
+                  <strong>Reforma Tributária 2026 — Manual de Adaptação e Estratégia</strong>
                 </div>
                 <div className="offer-body">
                   <div className="price-main"><sup>R$</sup>37<sup>,90</sup></div>
@@ -349,7 +348,7 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
 
                   <div className="offer-features">
                     <div className="offer-feature"><div className="feature-dot"></div>Manual completo em PDF (7 capítulos)</div>
-                    <div className="offer-feature"><div className="feature-dot"></div>Checklist de Sobrevivência 2026</div>
+                    <div className="offer-feature"><div className="feature-dot"></div>Checklist de Adaptação e Preparação 2026</div>
                     <div className="offer-feature"><div className="feature-dot"></div>Passo a passo de reprecificação</div>
                     <div className="offer-feature"><div className="feature-dot"></div>Scripts das 3 conversas estratégicas</div>
                     <div className="offer-feature"><div className="feature-dot"></div>Download imediato após o pagamento</div>
