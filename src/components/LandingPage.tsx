@@ -323,7 +323,9 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
               <div className="relative group cursor-pointer w-full max-w-md lg:max-w-full">
                 <img 
                   src="/mockup.png" 
-                  alt="" 
+                  alt="Mockup do e-book Reforma Tributária 2026 — Manual de Adaptação e Estratégia para Pequenas Empresas" 
+                  loading="lazy"
+                  decoding="async"
                   className="w-full drop-shadow-2xl rounded-xl object-contain transition-transform duration-500 group-hover:scale-105"
                 />
                 {/* Fallback visual caso a imagem não carregue */}
@@ -417,9 +419,21 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
               }
             ].map((faq, idx) => (
               <div key={idx} className={`faq-item ${openFaq === idx ? 'open' : ''}`}>
-                <div className="faq-q" onClick={() => toggleFaq(idx)}>
+                <div
+                  className="faq-q"
+                  role="button"
+                  tabIndex={0}
+                  aria-expanded={openFaq === idx}
+                  onClick={() => toggleFaq(idx)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      toggleFaq(idx);
+                    }
+                  }}
+                >
                   {faq.q}
-                  <span className="arrow">▾</span>
+                  <span className="arrow" aria-hidden="true">▾</span>
                 </div>
                 <div className="faq-a">
                   {faq.a}
@@ -452,7 +466,7 @@ export default function LandingPage({ setPage }: { setPage?: (page: string) => v
           Este site não faz parte do site do Facebook ou da Meta Platforms, Inc. Além disso, este site NÃO é endossado pelo Facebook de nenhuma maneira. FACEBOOK é uma marca comercial independente da Meta Platforms, Inc.
         </p>
         <p style={{ marginTop: '12px' }}>
-          <a href="#" onClick={(e) => { e.preventDefault(); setPage?.('privacy'); }}>Política de Privacidade</a> · <a href="#" onClick={(e) => { e.preventDefault(); setPage?.('terms'); }}>Termos de Uso</a> · <a href="#" onClick={(e) => { e.preventDefault(); setPage?.('contact'); }}>Contato</a>
+          <a href="/privacidade" onClick={(e) => { e.preventDefault(); setPage?.('privacy'); }}>Política de Privacidade</a> · <a href="/termos" onClick={(e) => { e.preventDefault(); setPage?.('terms'); }}>Termos de Uso</a> · <a href="/contato" onClick={(e) => { e.preventDefault(); setPage?.('contact'); }}>Contato</a>
         </p>
       </footer>
 
